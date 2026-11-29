@@ -269,7 +269,7 @@ function CashflowChart({
                 trend.length <= 7 ||
                 index % Math.ceil(trend.length / 5) === 0;
               return (
-                <g key={item.month} onMouseEnter={() => setActiveMonth(item.month)} onMouseLeave={() => setActiveMonth(null)}>
+                <g key={`${period}-${index}-${item.month}`} onMouseEnter={() => setActiveMonth(item.month)} onMouseLeave={() => setActiveMonth(null)}>
                   <circle cx={x} cy={y} r={activeMonth === item.month ? 6 : 4} fill="#d4af37" stroke="#181818" strokeWidth="2" />
                   <circle cx={x} cy={y} r="14" fill="transparent" className="cursor-crosshair" />
                   <title>{`${item.month}: revenue ${preciseMoney(item.revenueCents)}, expenses ${preciseMoney(item.expensesCents)}`}</title>
