@@ -266,8 +266,8 @@ function CashflowChart({
               const showLabel =
                 period === 'week' ||
                 period === '12m' ||
-                trend.length < 8 ||
-                index % Math.ceil(trend.length / 6) === 0;
+                trend.length <= 7 ||
+                index % Math.ceil(trend.length / 5) === 0;
               return (
                 <g key={item.month} onMouseEnter={() => setActiveMonth(item.month)} onMouseLeave={() => setActiveMonth(null)}>
                   <circle cx={x} cy={y} r={activeMonth === item.month ? 6 : 4} fill="#d4af37" stroke="#181818" strokeWidth="2" />

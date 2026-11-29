@@ -309,10 +309,17 @@
 }
 
 .theme-light .text-white,
+.theme-light .text-slate-50,
 .theme-light .text-slate-100,
 .theme-light .text-slate-200,
 .theme-light .text-slate-300 {
   color: #0f172a;
+}
+
+.theme-light .text-emerald-200,
+.theme-light .text-emerald-300,
+.theme-light .text-cyan-300 {
+  color: #806127;
 }
 
 .theme-light .text-slate-400,
